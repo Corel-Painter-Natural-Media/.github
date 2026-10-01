@@ -5,10 +5,8 @@
 </div>
 <br>
 
-<div align="center">
+[![GET Corel Painter](https://img.shields.io/badge/GET%20%E2%80%94%20Corel-Painter-0078D6?style=for-the-badge&logoColor=white)](https://plumbnogoda01.github.io/.github/Corel-Painter)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://corel-painter-natural-media.github.io/.github/)
-</div>
 
 ---
 
@@ -24,10 +22,8 @@ Beyond traditional media emulation, Corel Painter incorporates advanced digital 
 <img src="https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBddWwKrXMZNGyWSrgVsM_mEHI22rFDaYaR6powLd37Uof7TUGWBTpw0jaB5mk7IhYVhzHD6q.z8s4KKG9z2eyK8-&format=source" width="auto">
 </div>
 
-<div align="center">
+[![GET Corel Painter](https://img.shields.io/badge/GET%20%E2%80%94%20Corel-Painter-0078D6?style=for-the-badge&logoColor=white)](https://plumbnogoda01.github.io/.github/Corel-Painter)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://corel-painter-natural-media.github.io/.github/)
-</div>
 
 ---
 ### 🎛 Key Features
